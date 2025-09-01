@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 4cf391f2a78e4e742a4e430a6f4062a6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4741133127802901052
+    second: Deck Left Menu - Info_0
+  - first:
+      213: 7393936074242428591
+    second: Deck Left Menu - Info_1
+  - first:
+      213: 5240945206511465754
+    second: Deck Left Menu - Info_2
+  - first:
+      213: 1506253357214523546
+    second: Deck Left Menu - Info_3
+  - first:
+      213: 5959801667970911803
+    second: Deck Left Menu - Info_4
+  - first:
+      213: -1473360122265233282
+    second: Deck Left Menu - Info_5
+  - first:
+      213: -6679580967979312920
+    second: Deck Left Menu - Info_6
+  - first:
+      213: 538349963300484437
+    second: Deck Left Menu - Info_7
+  - first:
+      213: -357542437658184112
+    second: Deck Left Menu - Info_8
+  - first:
+      213: 8625864554985608073
+    second: Deck Left Menu - Info_9
+  - first:
+      213: 5657393828349578547
+    second: Deck Left Menu - Info_10
+  - first:
+      213: -7560805591140334659
+    second: Deck Left Menu - Info_11
+  - first:
+      213: 2669472279987226377
+    second: Deck Left Menu - Info_12
+  - first:
+      213: -3315002867601687337
+    second: Deck Left Menu - Info_13
+  - first:
+      213: 812770901638279319
+    second: Deck Left Menu - Info_14
+  - first:
+      213: -5269643121069958855
+    second: Deck Left Menu - Info_15
+  - first:
+      213: -3201467870997317094
+    second: Deck Left Menu - Info_16
+  - first:
+      213: -6680232965264456804
+    second: Deck Left Menu - Info_17
+  - first:
+      213: 770884868239221276
+    second: Deck Left Menu - Info_18
+  - first:
+      213: -4542624975303360650
+    second: Deck Left Menu - Info_19
+  - first:
+      213: 7442232647003824118
+    second: Deck Left Menu - Info_20
+  - first:
+      213: -3961007825966825052
+    second: Deck Left Menu - Info_21
+  - first:
+      213: 490140495316211339
+    second: Deck Left Menu - Info_22
+  - first:
+      213: 1663833910504109515
+    second: Deck Left Menu - Info_23
+  - first:
+      213: -1986401535925061053
+    second: Deck Left Menu - Info_24
+  - first:
+      213: -2926299227433874469
+    second: Deck Left Menu - Info_25
+  - first:
+      213: -426448052012950193
+    second: Deck Left Menu - Info_26
+  - first:
+      213: -5831675413918711208
+    second: Deck Left Menu - Info_27
+  - first:
+      213: 8829621144228387936
+    second: Deck Left Menu - Info_28
+  - first:
+      213: -1949429633398163553
+    second: Deck Left Menu - Info_29
+  - first:
+      213: -5895791295533924077
+    second: Deck Left Menu - Info_30
+  - first:
+      213: -8257769532671687114
+    second: Deck Left Menu - Info_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_0
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 3533
+        width: 276
+        height: 210
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cda8743a8c143eb0800000000000000
+      internalID: -4741133127802901052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_1
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 3420
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fae8a2d4fa98c9660800000000000000
+      internalID: 7393936074242428591
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_2
+      rect:
+        serializedVersion: 2
+        x: 77
+        y: 3420
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a15f669c5e39bb840800000000000000
+      internalID: 5240945206511465754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_3
+      rect:
+        serializedVersion: 2
+        x: 106
+        y: 3421
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a90e28aa27947e410800000000000000
+      internalID: 1506253357214523546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_4
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 3421
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3ecf276a0875b250800000000000000
+      internalID: 5959801667970911803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_5
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 3421
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e78972666c29d8be0800000000000000
+      internalID: -1473360122265233282
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_6
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 3421
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e81223ef7c5d43a0800000000000000
+      internalID: -6679580967979312920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_7
+      rect:
+        serializedVersion: 2
+        x: 238
+        y: 3421
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 555be57707a987700800000000000000
+      internalID: 538349963300484437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_8
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 3102
+        width: 289
+        height: 220
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 056b14b1c01c90bf0800000000000000
+      internalID: -357542437658184112
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_9
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 2997
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 983dc886c1a35b770800000000000000
+      internalID: 8625864554985608073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_10
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2996
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33d834576b9138e40800000000000000
+      internalID: 5657393828349578547
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_11
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 2997
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db30b4caf5f921790800000000000000
+      internalID: -7560805591140334659
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_12
+      rect:
+        serializedVersion: 2
+        x: 147
+        y: 2996
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 907046a25eedb0520800000000000000
+      internalID: 2669472279987226377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_13
+      rect:
+        serializedVersion: 2
+        x: 173
+        y: 2997
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7dc333f947ebef1d0800000000000000
+      internalID: -3315002867601687337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_14
+      rect:
+        serializedVersion: 2
+        x: 202
+        y: 2997
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7907ceb24da874b00800000000000000
+      internalID: 812770901638279319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_15
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 2997
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9395b8b40877ed6b0800000000000000
+      internalID: -5269643121069958855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_16
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2697
+        width: 291
+        height: 218
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1af065fee91293d0800000000000000
+      internalID: -3201467870997317094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_17
+      rect:
+        serializedVersion: 2
+        x: 89
+        y: 2600
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c93ce80f28b0b43a0800000000000000
+      internalID: -6680232965264456804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_18
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 2601
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c126f1e04bbb2ba00800000000000000
+      internalID: 770884868239221276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_19
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 2601
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 67fb93f17aa55f0c0800000000000000
+      internalID: -4542624975303360650
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_20
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 2601
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff5a7c692f184760800000000000000
+      internalID: 7442232647003824118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_21
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 2601
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a184bc5e5ca709c0800000000000000
+      internalID: -3961007825966825052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_22
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2285
+        width: 288
+        height: 219
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b865b510f245dc600800000000000000
+      internalID: 490140495316211339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_23
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 2189
+        width: 10
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc5b8d05020271710800000000000000
+      internalID: 1663833910504109515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_24
+      rect:
+        serializedVersion: 2
+        x: 117
+        y: 2189
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34a75e5d352ee64e0800000000000000
+      internalID: -1986401535925061053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_25
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 2189
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdbcd4a5b52b367d0800000000000000
+      internalID: -2926299227433874469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_26
+      rect:
+        serializedVersion: 2
+        x: 172
+        y: 2189
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4d5c9091c3f41af0800000000000000
+      internalID: -426448052012950193
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_27
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 140
+        width: 222
+        height: 180
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8520ffbcb1ab11fa0800000000000000
+      internalID: -5831675413918711208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_28
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 29
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 06cd20b36ad198a70800000000000000
+      internalID: 8829621144228387936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_29
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 29
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f97bea2b31c32f4e0800000000000000
+      internalID: -1949429633398163553
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_30
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 28
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3114cdfcd01fd2ea0800000000000000
+      internalID: -5895791295533924077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Deck Left Menu - Info_31
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 29
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6368f009c52866d80800000000000000
+      internalID: -8257769532671687114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Deck Left Menu - Info_0: -4741133127802901052
+      Deck Left Menu - Info_1: 7393936074242428591
+      Deck Left Menu - Info_10: 5657393828349578547
+      Deck Left Menu - Info_11: -7560805591140334659
+      Deck Left Menu - Info_12: 2669472279987226377
+      Deck Left Menu - Info_13: -3315002867601687337
+      Deck Left Menu - Info_14: 812770901638279319
+      Deck Left Menu - Info_15: -5269643121069958855
+      Deck Left Menu - Info_16: -3201467870997317094
+      Deck Left Menu - Info_17: -6680232965264456804
+      Deck Left Menu - Info_18: 770884868239221276
+      Deck Left Menu - Info_19: -4542624975303360650
+      Deck Left Menu - Info_2: 5240945206511465754
+      Deck Left Menu - Info_20: 7442232647003824118
+      Deck Left Menu - Info_21: -3961007825966825052
+      Deck Left Menu - Info_22: 490140495316211339
+      Deck Left Menu - Info_23: 1663833910504109515
+      Deck Left Menu - Info_24: -1986401535925061053
+      Deck Left Menu - Info_25: -2926299227433874469
+      Deck Left Menu - Info_26: -426448052012950193
+      Deck Left Menu - Info_27: -5831675413918711208
+      Deck Left Menu - Info_28: 8829621144228387936
+      Deck Left Menu - Info_29: -1949429633398163553
+      Deck Left Menu - Info_3: 1506253357214523546
+      Deck Left Menu - Info_30: -5895791295533924077
+      Deck Left Menu - Info_31: -8257769532671687114
+      Deck Left Menu - Info_4: 5959801667970911803
+      Deck Left Menu - Info_5: -1473360122265233282
+      Deck Left Menu - Info_6: -6679580967979312920
+      Deck Left Menu - Info_7: 538349963300484437
+      Deck Left Menu - Info_8: -357542437658184112
+      Deck Left Menu - Info_9: 8625864554985608073
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

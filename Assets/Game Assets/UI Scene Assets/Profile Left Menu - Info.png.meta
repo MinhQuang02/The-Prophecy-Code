@@ -1,0 +1,1274 @@
+fileFormatVersion: 2
+guid: 643fa999e9283614189a48fafb468ed9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7315491881176600971
+    second: Profile Left Menu - Info_0
+  - first:
+      213: 8937169657909303413
+    second: Profile Left Menu - Info_1
+  - first:
+      213: -7086079685504339298
+    second: Profile Left Menu - Info_2
+  - first:
+      213: 3794202568423257645
+    second: Profile Left Menu - Info_3
+  - first:
+      213: -7324754267741533657
+    second: Profile Left Menu - Info_4
+  - first:
+      213: 4556739470784906879
+    second: Profile Left Menu - Info_5
+  - first:
+      213: -2183102405042870573
+    second: Profile Left Menu - Info_6
+  - first:
+      213: 8693351015781958115
+    second: Profile Left Menu - Info_7
+  - first:
+      213: 4472229453623490510
+    second: Profile Left Menu - Info_8
+  - first:
+      213: -4053014388052236792
+    second: Profile Left Menu - Info_9
+  - first:
+      213: 7288887268790071222
+    second: Profile Left Menu - Info_10
+  - first:
+      213: -745136683162083973
+    second: Profile Left Menu - Info_11
+  - first:
+      213: -3779334412409752274
+    second: Profile Left Menu - Info_12
+  - first:
+      213: 3998135372735559573
+    second: Profile Left Menu - Info_13
+  - first:
+      213: -2310286193618239539
+    second: Profile Left Menu - Info_14
+  - first:
+      213: -1032935510019998658
+    second: Profile Left Menu - Info_15
+  - first:
+      213: -3009905938909187810
+    second: Profile Left Menu - Info_16
+  - first:
+      213: 206977340889982624
+    second: Profile Left Menu - Info_17
+  - first:
+      213: -9145606639817632853
+    second: Profile Left Menu - Info_18
+  - first:
+      213: 4567355374177590524
+    second: Profile Left Menu - Info_19
+  - first:
+      213: -2221251627082183326
+    second: Profile Left Menu - Info_20
+  - first:
+      213: -4584390063456943526
+    second: Profile Left Menu - Info_21
+  - first:
+      213: -6147652491144389661
+    second: Profile Left Menu - Info_22
+  - first:
+      213: -7021557777112346377
+    second: Profile Left Menu - Info_23
+  - first:
+      213: -3226581813981155580
+    second: Profile Left Menu - Info_24
+  - first:
+      213: 385288849223833839
+    second: Profile Left Menu - Info_25
+  - first:
+      213: 6432027378895802501
+    second: Profile Left Menu - Info_26
+  - first:
+      213: 3055674657978664555
+    second: Profile Left Menu - Info_27
+  - first:
+      213: 1061482057876975395
+    second: Profile Left Menu - Info_28
+  - first:
+      213: 1731627623370617219
+    second: Profile Left Menu - Info_29
+  - first:
+      213: 4978588044266269907
+    second: Profile Left Menu - Info_30
+  - first:
+      213: 4336045666358400062
+    second: Profile Left Menu - Info_31
+  - first:
+      213: 4757842016989386638
+    second: Profile Left Menu - Info_32
+  - first:
+      213: -3196426145008006007
+    second: Profile Left Menu - Info_33
+  - first:
+      213: -942310308185192842
+    second: Profile Left Menu - Info_34
+  - first:
+      213: 7574067135625788134
+    second: Profile Left Menu - Info_35
+  - first:
+      213: 480592353530621464
+    second: Profile Left Menu - Info_36
+  - first:
+      213: 6418606521725376057
+    second: Profile Left Menu - Info_37
+  - first:
+      213: -3750934471483554105
+    second: Profile Left Menu - Info_38
+  - first:
+      213: 7822156531157098712
+    second: Profile Left Menu - Info_39
+  - first:
+      213: 4185320958858394947
+    second: Profile Left Menu - Info_40
+  - first:
+      213: -3465777347914319947
+    second: Profile Left Menu - Info_41
+  - first:
+      213: 4415977393627554386
+    second: Profile Left Menu - Info_42
+  - first:
+      213: 7089835100875807348
+    second: Profile Left Menu - Info_43
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 3509
+        width: 251
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57ee639a4e62a7a90800000000000000
+      internalID: -7315491881176600971
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_1
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 3420
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5785515e374370c70800000000000000
+      internalID: 8937169657909303413
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_2
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 3420
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e92f667d11039ad90800000000000000
+      internalID: -7086079685504339298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_3
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 3421
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d263eb82227b7a430800000000000000
+      internalID: 3794202568423257645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_4
+      rect:
+        serializedVersion: 2
+        x: 140
+        y: 3421
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72a4d3c3dce395a90800000000000000
+      internalID: -7324754267741533657
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_5
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 3421
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f76c222f76acc3f30800000000000000
+      internalID: 4556739470784906879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_6
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 3421
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d66e1fddef04b1e0800000000000000
+      internalID: -2183102405042870573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_7
+      rect:
+        serializedVersion: 2
+        x: 234
+        y: 3421
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e1077380bcf4a870800000000000000
+      internalID: 8693351015781958115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_8
+      rect:
+        serializedVersion: 2
+        x: 40
+        y: 3098
+        width: 234
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec774414efc801e30800000000000000
+      internalID: 4472229453623490510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2996
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 806699a43ecc0c7c0800000000000000
+      internalID: -4053014388052236792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_10
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 2996
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6bf69105a54572560800000000000000
+      internalID: 7288887268790071222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_11
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2997
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7dd203722eb8a5f0800000000000000
+      internalID: -745136683162083973
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_12
+      rect:
+        serializedVersion: 2
+        x: 107
+        y: 2997
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2538ec206b1d8bc0800000000000000
+      internalID: -3779334412409752274
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_13
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 2997
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 597b3df30fa3c7730800000000000000
+      internalID: 3998135372735559573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_14
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2996
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcf35e382f630ffd0800000000000000
+      internalID: -2310286193618239539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_15
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 2997
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3cfe5950a64aa1f0800000000000000
+      internalID: -1032935510019998658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_16
+      rect:
+        serializedVersion: 2
+        x: 214
+        y: 2997
+        width: 10
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e11baf7ee7aaa36d0800000000000000
+      internalID: -3009905938909187810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_17
+      rect:
+        serializedVersion: 2
+        x: 229
+        y: 2996
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a66d408bc45fd200800000000000000
+      internalID: 206977340889982624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_18
+      rect:
+        serializedVersion: 2
+        x: 259
+        y: 2997
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba357327737441180800000000000000
+      internalID: -9145606639817632853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_19
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 2689
+        width: 186
+        height: 184
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc93d09381826f30800000000000000
+      internalID: 4567355374177590524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_20
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 2872
+        width: 54
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26d0203f9678c21e0800000000000000
+      internalID: -2221251627082183326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_21
+      rect:
+        serializedVersion: 2
+        x: 59
+        y: 2601
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a5281d3c689f060c0800000000000000
+      internalID: -4584390063456943526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_22
+      rect:
+        serializedVersion: 2
+        x: 85
+        y: 2601
+        width: 10
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eb1bc681a62faaa0800000000000000
+      internalID: -6147652491144389661
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_23
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 2601
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f0565d476a6e8e90800000000000000
+      internalID: -7021557777112346377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_24
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 2601
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40feae27fe0e833d0800000000000000
+      internalID: -3226581813981155580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_25
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 2601
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe8d7e1ca22d85500800000000000000
+      internalID: 385288849223833839
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_26
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 2601
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 580dba0a2d6234950800000000000000
+      internalID: 6432027378895802501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_27
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 2601
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b664bf969efe76a20800000000000000
+      internalID: 3055674657978664555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_28
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2300
+        width: 260
+        height: 203
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 32f2533ce442bbe00800000000000000
+      internalID: 1061482057876975395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_29
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 2189
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 381724e162af70810800000000000000
+      internalID: 1731627623370617219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_30
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 2189
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dc6f75d27f771540800000000000000
+      internalID: 4978588044266269907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_31
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 2189
+        width: 10
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e341a296f8abc2c30800000000000000
+      internalID: 4336045666358400062
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_32
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 2189
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8794183b10470240800000000000000
+      internalID: 4757842016989386638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_33
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 2189
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98cc6044b5304a3d0800000000000000
+      internalID: -3196426145008006007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_34
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 2189
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676ce6c64cd3ce2f0800000000000000
+      internalID: -942310308185192842
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_35
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 2188
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ea7fe34eed7c1960800000000000000
+      internalID: 7574067135625788134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_36
+      rect:
+        serializedVersion: 2
+        x: 58
+        y: 133
+        width: 194
+        height: 187
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81e26f103386ba600800000000000000
+      internalID: 480592353530621464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_37
+      rect:
+        serializedVersion: 2
+        x: 66
+        y: 29
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9365270df98731950800000000000000
+      internalID: 6418606521725376057
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_38
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 29
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c68473b8f002fbc0800000000000000
+      internalID: -3750934471483554105
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_39
+      rect:
+        serializedVersion: 2
+        x: 123
+        y: 28
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d0ee19ebe1ed8c60800000000000000
+      internalID: 7822156531157098712
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_40
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 29
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34d70cfbc3f351a30800000000000000
+      internalID: 4185320958858394947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_41
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 29
+        width: 10
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7b8f25dd517efc0800000000000000
+      internalID: -3465777347914319947
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_42
+      rect:
+        serializedVersion: 2
+        x: 194
+        y: 29
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 252635bea04b84d30800000000000000
+      internalID: 4415977393627554386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Profile Left Menu - Info_43
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 29
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47a5ccfe577246260800000000000000
+      internalID: 7089835100875807348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Profile Left Menu - Info_0: -7315491881176600971
+      Profile Left Menu - Info_1: 8937169657909303413
+      Profile Left Menu - Info_10: 7288887268790071222
+      Profile Left Menu - Info_11: -745136683162083973
+      Profile Left Menu - Info_12: -3779334412409752274
+      Profile Left Menu - Info_13: 3998135372735559573
+      Profile Left Menu - Info_14: -2310286193618239539
+      Profile Left Menu - Info_15: -1032935510019998658
+      Profile Left Menu - Info_16: -3009905938909187810
+      Profile Left Menu - Info_17: 206977340889982624
+      Profile Left Menu - Info_18: -9145606639817632853
+      Profile Left Menu - Info_19: 4567355374177590524
+      Profile Left Menu - Info_2: -7086079685504339298
+      Profile Left Menu - Info_20: -2221251627082183326
+      Profile Left Menu - Info_21: -4584390063456943526
+      Profile Left Menu - Info_22: -6147652491144389661
+      Profile Left Menu - Info_23: -7021557777112346377
+      Profile Left Menu - Info_24: -3226581813981155580
+      Profile Left Menu - Info_25: 385288849223833839
+      Profile Left Menu - Info_26: 6432027378895802501
+      Profile Left Menu - Info_27: 3055674657978664555
+      Profile Left Menu - Info_28: 1061482057876975395
+      Profile Left Menu - Info_29: 1731627623370617219
+      Profile Left Menu - Info_3: 3794202568423257645
+      Profile Left Menu - Info_30: 4978588044266269907
+      Profile Left Menu - Info_31: 4336045666358400062
+      Profile Left Menu - Info_32: 4757842016989386638
+      Profile Left Menu - Info_33: -3196426145008006007
+      Profile Left Menu - Info_34: -942310308185192842
+      Profile Left Menu - Info_35: 7574067135625788134
+      Profile Left Menu - Info_36: 480592353530621464
+      Profile Left Menu - Info_37: 6418606521725376057
+      Profile Left Menu - Info_38: -3750934471483554105
+      Profile Left Menu - Info_39: 7822156531157098712
+      Profile Left Menu - Info_4: -7324754267741533657
+      Profile Left Menu - Info_40: 4185320958858394947
+      Profile Left Menu - Info_41: -3465777347914319947
+      Profile Left Menu - Info_42: 4415977393627554386
+      Profile Left Menu - Info_43: 7089835100875807348
+      Profile Left Menu - Info_5: 4556739470784906879
+      Profile Left Menu - Info_6: -2183102405042870573
+      Profile Left Menu - Info_7: 8693351015781958115
+      Profile Left Menu - Info_8: 4472229453623490510
+      Profile Left Menu - Info_9: -4053014388052236792
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

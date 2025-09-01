@@ -1,0 +1,1014 @@
+fileFormatVersion: 2
+guid: 7ab4af4f90790094e9b58248417b9990
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5054510353371258367
+    second: "\xA9 2025 BEETHORIA. All rights reserved._0"
+  - first:
+      213: -7093703215863273001
+    second: "\xA9 2025 BEETHORIA. All rights reserved._1"
+  - first:
+      213: -6846893806026778128
+    second: "\xA9 2025 BEETHORIA. All rights reserved._2"
+  - first:
+      213: 3956074463845719421
+    second: "\xA9 2025 BEETHORIA. All rights reserved._3"
+  - first:
+      213: -5285438515274666245
+    second: "\xA9 2025 BEETHORIA. All rights reserved._4"
+  - first:
+      213: 6651191993977448500
+    second: "\xA9 2025 BEETHORIA. All rights reserved._5"
+  - first:
+      213: -6600654743754542018
+    second: "\xA9 2025 BEETHORIA. All rights reserved._6"
+  - first:
+      213: 6128758095439490647
+    second: "\xA9 2025 BEETHORIA. All rights reserved._7"
+  - first:
+      213: 2544290646619353948
+    second: "\xA9 2025 BEETHORIA. All rights reserved._8"
+  - first:
+      213: 3284726512740040522
+    second: "\xA9 2025 BEETHORIA. All rights reserved._9"
+  - first:
+      213: -3471748892809023344
+    second: "\xA9 2025 BEETHORIA. All rights reserved._10"
+  - first:
+      213: -4531783621484084197
+    second: "\xA9 2025 BEETHORIA. All rights reserved._11"
+  - first:
+      213: 3001924193560051003
+    second: "\xA9 2025 BEETHORIA. All rights reserved._12"
+  - first:
+      213: 1714114976188231560
+    second: "\xA9 2025 BEETHORIA. All rights reserved._13"
+  - first:
+      213: -7656163051321859263
+    second: "\xA9 2025 BEETHORIA. All rights reserved._14"
+  - first:
+      213: 5363160818777165613
+    second: "\xA9 2025 BEETHORIA. All rights reserved._15"
+  - first:
+      213: 4385224475930798761
+    second: "\xA9 2025 BEETHORIA. All rights reserved._16"
+  - first:
+      213: 7335232931269899758
+    second: "\xA9 2025 BEETHORIA. All rights reserved._17"
+  - first:
+      213: -4742448122734297195
+    second: "\xA9 2025 BEETHORIA. All rights reserved._18"
+  - first:
+      213: 2361415741138809434
+    second: "\xA9 2025 BEETHORIA. All rights reserved._19"
+  - first:
+      213: 2209592051941539360
+    second: "\xA9 2025 BEETHORIA. All rights reserved._20"
+  - first:
+      213: 5244394834017993924
+    second: "\xA9 2025 BEETHORIA. All rights reserved._21"
+  - first:
+      213: 2291044027873371845
+    second: "\xA9 2025 BEETHORIA. All rights reserved._22"
+  - first:
+      213: 501950726059527903
+    second: "\xA9 2025 BEETHORIA. All rights reserved._23"
+  - first:
+      213: -4459611518985944267
+    second: "\xA9 2025 BEETHORIA. All rights reserved._24"
+  - first:
+      213: 6671636467314333106
+    second: "\xA9 2025 BEETHORIA. All rights reserved._25"
+  - first:
+      213: 3010634323490698309
+    second: "\xA9 2025 BEETHORIA. All rights reserved._26"
+  - first:
+      213: -5041930254748666351
+    second: "\xA9 2025 BEETHORIA. All rights reserved._27"
+  - first:
+      213: -4690936458413861462
+    second: "\xA9 2025 BEETHORIA. All rights reserved._28"
+  - first:
+      213: -1939696252423029451
+    second: "\xA9 2025 BEETHORIA. All rights reserved._29"
+  - first:
+      213: -1962549598543907749
+    second: "\xA9 2025 BEETHORIA. All rights reserved._30"
+  - first:
+      213: 6142942303700235087
+    second: "\xA9 2025 BEETHORIA. All rights reserved._31"
+  - first:
+      213: 7525442682413992491
+    second: "\xA9 2025 BEETHORIA. All rights reserved._32"
+  - first:
+      213: -4230775431206581896
+    second: "\xA9 2025 BEETHORIA. All rights reserved._33"
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._0"
+      rect:
+        serializedVersion: 2
+        x: 2
+        y: 10
+        width: 50
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd5a3ee26a352640800000000000000
+      internalID: 5054510353371258367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._1"
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 16
+        width: 28
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d96c6c528a1e8d90800000000000000
+      internalID: -7093703215863273001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._2"
+      rect:
+        serializedVersion: 2
+        x: 108
+        y: 15
+        width: 33
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f993fc1c52faf0a0800000000000000
+      internalID: -6846893806026778128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._3"
+      rect:
+        serializedVersion: 2
+        x: 145
+        y: 16
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d9482c3ccc6e630800000000000000
+      internalID: 3956074463845719421
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._4"
+      rect:
+        serializedVersion: 2
+        x: 179
+        y: 15
+        width: 29
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bfea2ee7ca956a6b0800000000000000
+      internalID: -5285438515274666245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._5"
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 16
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 438a2f501e7cd4c50800000000000000
+      internalID: 6651191993977448500
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._6"
+      rect:
+        serializedVersion: 2
+        x: 274
+        y: 16
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e3473897b73c564a0800000000000000
+      internalID: -6600654743754542018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._7"
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 16
+        width: 37
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 75e68f82409bd0550800000000000000
+      internalID: 6128758095439490647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._8"
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 16
+        width: 38
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c537815ecd22f4320800000000000000
+      internalID: 2544290646619353948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._9"
+      rect:
+        serializedVersion: 2
+        x: 394
+        y: 16
+        width: 46
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f7d203c51b59d20800000000000000
+      internalID: 3284726512740040522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._10"
+      rect:
+        serializedVersion: 2
+        x: 447
+        y: 14
+        width: 43
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09033cea6ced1dfc0800000000000000
+      internalID: -3471748892809023344
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._11"
+      rect:
+        serializedVersion: 2
+        x: 497
+        y: 14
+        width: 47
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b1402828ecedb11c0800000000000000
+      internalID: -4531783621484084197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._12"
+      rect:
+        serializedVersion: 2
+        x: 542
+        y: 16
+        width: 18
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3d3ccf262af8a920800000000000000
+      internalID: 3001924193560051003
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._13"
+      rect:
+        serializedVersion: 2
+        x: 562
+        y: 16
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f60e33d72c9c710800000000000000
+      internalID: 1714114976188231560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._14"
+      rect:
+        serializedVersion: 2
+        x: 644
+        y: 16
+        width: 46
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1436d77d448dfb590800000000000000
+      internalID: -7656163051321859263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._15"
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 16
+        width: 14
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2f81847956cd6a40800000000000000
+      internalID: 5363160818777165613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._16"
+      rect:
+        serializedVersion: 2
+        x: 709
+        y: 16
+        width: 13
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9aa243c4d627bdc30800000000000000
+      internalID: 4385224475930798761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._17"
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 16
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee5f61dbc7bfbc560800000000000000
+      internalID: 7335232931269899758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._18"
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 50
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59f34b61f807f2eb0800000000000000
+      internalID: -4742448122734297195
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._19"
+      rect:
+        serializedVersion: 2
+        x: 786
+        y: 0
+        width: 30
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a523891fa1f65c020800000000000000
+      internalID: 2361415741138809434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._20"
+      rect:
+        serializedVersion: 2
+        x: 818
+        y: 16
+        width: 33
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02e708aa34c0aae10800000000000000
+      internalID: 2209592051941539360
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._21"
+      rect:
+        serializedVersion: 2
+        x: 854
+        y: 15
+        width: 17
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4c44987c055d7c840800000000000000
+      internalID: 5244394834017993924
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._22"
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 15
+        width: 22
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c62c26a76c6bcf10800000000000000
+      internalID: 2291044027873371845
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._23"
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 16
+        width: 21
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fde0781a68947f600800000000000000
+      internalID: 501950726059527903
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._24"
+      rect:
+        serializedVersion: 2
+        x: 944
+        y: 15
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5334a9693f64c12c0800000000000000
+      internalID: -4459611518985944267
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._25"
+      rect:
+        serializedVersion: 2
+        x: 977
+        y: 15
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b510d8e40a669c50800000000000000
+      internalID: 6671636467314333106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._26"
+      rect:
+        serializedVersion: 2
+        x: 1004
+        y: 15
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 544f24857fbe7c920800000000000000
+      internalID: 3010634323490698309
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._27"
+      rect:
+        serializedVersion: 2
+        x: 1036
+        y: 16
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11639678527770ab0800000000000000
+      internalID: -5041930254748666351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._28"
+      rect:
+        serializedVersion: 2
+        x: 1090
+        y: 15
+        width: 27
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa5105c052276eeb0800000000000000
+      internalID: -4690936458413861462
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._29"
+      rect:
+        serializedVersion: 2
+        x: 1123
+        y: 15
+        width: 31
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 53d3b2e0980d415e0800000000000000
+      internalID: -1939696252423029451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._30"
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 15
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5474b4c98f93c4e0800000000000000
+      internalID: -1962549598543907749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._31"
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 16
+        width: 14
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f43b5cf7a7d104550800000000000000
+      internalID: 6142942303700235087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._32"
+      rect:
+        serializedVersion: 2
+        x: 1058
+        y: 16
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2a49d68f3ebf6860800000000000000
+      internalID: 7525442682413992491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: "\xA9 2025 BEETHORIA. All rights reserved._33"
+      rect:
+        serializedVersion: 2
+        x: 1161
+        y: 15
+        width: 6
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8794b7239244945c0800000000000000
+      internalID: -4230775431206581896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      "\xA9 2025 BEETHORIA. All rights reserved._0": 5054510353371258367
+      "\xA9 2025 BEETHORIA. All rights reserved._1": -7093703215863273001
+      "\xA9 2025 BEETHORIA. All rights reserved._10": -3471748892809023344
+      "\xA9 2025 BEETHORIA. All rights reserved._11": -4531783621484084197
+      "\xA9 2025 BEETHORIA. All rights reserved._12": 3001924193560051003
+      "\xA9 2025 BEETHORIA. All rights reserved._13": 1714114976188231560
+      "\xA9 2025 BEETHORIA. All rights reserved._14": -7656163051321859263
+      "\xA9 2025 BEETHORIA. All rights reserved._15": 5363160818777165613
+      "\xA9 2025 BEETHORIA. All rights reserved._16": 4385224475930798761
+      "\xA9 2025 BEETHORIA. All rights reserved._17": 7335232931269899758
+      "\xA9 2025 BEETHORIA. All rights reserved._18": -4742448122734297195
+      "\xA9 2025 BEETHORIA. All rights reserved._19": 2361415741138809434
+      "\xA9 2025 BEETHORIA. All rights reserved._2": -6846893806026778128
+      "\xA9 2025 BEETHORIA. All rights reserved._20": 2209592051941539360
+      "\xA9 2025 BEETHORIA. All rights reserved._21": 5244394834017993924
+      "\xA9 2025 BEETHORIA. All rights reserved._22": 2291044027873371845
+      "\xA9 2025 BEETHORIA. All rights reserved._23": 501950726059527903
+      "\xA9 2025 BEETHORIA. All rights reserved._24": -4459611518985944267
+      "\xA9 2025 BEETHORIA. All rights reserved._25": 6671636467314333106
+      "\xA9 2025 BEETHORIA. All rights reserved._26": 3010634323490698309
+      "\xA9 2025 BEETHORIA. All rights reserved._27": -5041930254748666351
+      "\xA9 2025 BEETHORIA. All rights reserved._28": -4690936458413861462
+      "\xA9 2025 BEETHORIA. All rights reserved._29": -1939696252423029451
+      "\xA9 2025 BEETHORIA. All rights reserved._3": 3956074463845719421
+      "\xA9 2025 BEETHORIA. All rights reserved._30": -1962549598543907749
+      "\xA9 2025 BEETHORIA. All rights reserved._31": 6142942303700235087
+      "\xA9 2025 BEETHORIA. All rights reserved._32": 7525442682413992491
+      "\xA9 2025 BEETHORIA. All rights reserved._33": -4230775431206581896
+      "\xA9 2025 BEETHORIA. All rights reserved._4": -5285438515274666245
+      "\xA9 2025 BEETHORIA. All rights reserved._5": 6651191993977448500
+      "\xA9 2025 BEETHORIA. All rights reserved._6": -6600654743754542018
+      "\xA9 2025 BEETHORIA. All rights reserved._7": 6128758095439490647
+      "\xA9 2025 BEETHORIA. All rights reserved._8": 2544290646619353948
+      "\xA9 2025 BEETHORIA. All rights reserved._9": 3284726512740040522
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

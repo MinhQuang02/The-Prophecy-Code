@@ -1,0 +1,520 @@
+fileFormatVersion: 2
+guid: ce5e716128ed3bf4bac36c0a9b5c90ed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6687375553879832018
+    second: Top - 4_0
+  - first:
+      213: -8138332863663174306
+    second: Top - 4_1
+  - first:
+      213: -2816731952588453390
+    second: Top - 4_2
+  - first:
+      213: 3173760521103969678
+    second: Top - 4_3
+  - first:
+      213: -1222076259839827367
+    second: Top - 4_4
+  - first:
+      213: -2869051108172673102
+    second: Top - 4_5
+  - first:
+      213: -7502821308390766868
+    second: Top - 4_6
+  - first:
+      213: 8246980167659936546
+    second: Top - 4_7
+  - first:
+      213: 8245408339073608979
+    second: Top - 4_8
+  - first:
+      213: 65950607378175061
+    second: Top - 4_9
+  - first:
+      213: 1185195550404951110
+    second: Top - 4_10
+  - first:
+      213: 4250787842544226509
+    second: Top - 4_11
+  - first:
+      213: -5192695728865208064
+    second: Top - 4_12
+  - first:
+      213: 2510001812104937377
+    second: Top - 4_13
+  - first:
+      213: -7779956335085596449
+    second: Top - 4_14
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Top - 4_0
+      rect:
+        serializedVersion: 2
+        x: 6395
+        y: 2615
+        width: 27
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e2a8c5f6d5ba133a0800000000000000
+      internalID: -6687375553879832018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_1
+      rect:
+        serializedVersion: 2
+        x: 6428
+        y: 2615
+        width: 25
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5d08751165de0f80800000000000000
+      internalID: -8138332863663174306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_2
+      rect:
+        serializedVersion: 2
+        x: 6458
+        y: 2614
+        width: 26
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f9097a7635f8e8d0800000000000000
+      internalID: -2816731952588453390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_3
+      rect:
+        serializedVersion: 2
+        x: 6490
+        y: 2615
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8d8f8ee0667b0c20800000000000000
+      internalID: 3173760521103969678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_4
+      rect:
+        serializedVersion: 2
+        x: 6539
+        y: 2614
+        width: 26
+        height: 55
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9522fc3dd105a0fe0800000000000000
+      internalID: -1222076259839827367
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_5
+      rect:
+        serializedVersion: 2
+        x: 6570
+        y: 2615
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2bf4deec7351f28d0800000000000000
+      internalID: -2869051108172673102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_6
+      rect:
+        serializedVersion: 2
+        x: 6603
+        y: 2615
+        width: 25
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ce6032c85cf90e790800000000000000
+      internalID: -7502821308390766868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_7
+      rect:
+        serializedVersion: 2
+        x: 6633
+        y: 2615
+        width: 28
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22bdf03a4c8237270800000000000000
+      internalID: 8246980167659936546
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_8
+      rect:
+        serializedVersion: 2
+        x: 6664
+        y: 2615
+        width: 29
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 31da686c2339d6270800000000000000
+      internalID: 8245408339073608979
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_9
+      rect:
+        serializedVersion: 2
+        x: 6698
+        y: 2615
+        width: 10
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5545f7d5abd4ae000800000000000000
+      internalID: 65950607378175061
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_10
+      rect:
+        serializedVersion: 2
+        x: 6715
+        y: 2615
+        width: 25
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64cb24bd219a27010800000000000000
+      internalID: 1185195550404951110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_11
+      rect:
+        serializedVersion: 2
+        x: 6744
+        y: 2615
+        width: 40
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc0d56a6505ddfa30800000000000000
+      internalID: 4250787842544226509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_12
+      rect:
+        serializedVersion: 2
+        x: 6824
+        y: 2585
+        width: 87
+        height: 110
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0091d462fb6dfe7b0800000000000000
+      internalID: -5192695728865208064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_13
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 5797
+        height: 2561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aff91c795155d220800000000000000
+      internalID: 2510001812104937377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 4_14
+      rect:
+        serializedVersion: 2
+        x: 5943
+        y: 0
+        width: 978
+        height: 2561
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd05c27eeea080490800000000000000
+      internalID: -7779956335085596449
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Top - 4_0: -6687375553879832018
+      Top - 4_1: -8138332863663174306
+      Top - 4_10: 1185195550404951110
+      Top - 4_11: 4250787842544226509
+      Top - 4_12: -5192695728865208064
+      Top - 4_13: 2510001812104937377
+      Top - 4_14: -7779956335085596449
+      Top - 4_2: -2816731952588453390
+      Top - 4_3: 3173760521103969678
+      Top - 4_4: -1222076259839827367
+      Top - 4_5: -2869051108172673102
+      Top - 4_6: -7502821308390766868
+      Top - 4_7: 8246980167659936546
+      Top - 4_8: 8245408339073608979
+      Top - 4_9: 65950607378175061
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

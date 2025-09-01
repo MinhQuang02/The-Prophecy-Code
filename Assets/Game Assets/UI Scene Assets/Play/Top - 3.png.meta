@@ -1,0 +1,988 @@
+fileFormatVersion: 2
+guid: d46fef2b4efde24468ff8f69c1b32e01
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -7775021361480573441
+    second: Top - 3_0
+  - first:
+      213: -8648177552080681395
+    second: Top - 3_1
+  - first:
+      213: 8103058894281229235
+    second: Top - 3_2
+  - first:
+      213: -906383464980689445
+    second: Top - 3_3
+  - first:
+      213: -5944103548132233071
+    second: Top - 3_4
+  - first:
+      213: 6958927324947735815
+    second: Top - 3_5
+  - first:
+      213: -8664929755305305686
+    second: Top - 3_6
+  - first:
+      213: -4541052931056274816
+    second: Top - 3_7
+  - first:
+      213: -6887222814294959394
+    second: Top - 3_8
+  - first:
+      213: -6912509321179381680
+    second: Top - 3_9
+  - first:
+      213: -4499293684860165032
+    second: Top - 3_10
+  - first:
+      213: 3468403790839591698
+    second: Top - 3_11
+  - first:
+      213: -5280413518803638304
+    second: Top - 3_12
+  - first:
+      213: 1982378584308839229
+    second: Top - 3_13
+  - first:
+      213: 3307488657372731912
+    second: Top - 3_14
+  - first:
+      213: 6056455276394605951
+    second: Top - 3_15
+  - first:
+      213: 8763852089676325879
+    second: Top - 3_16
+  - first:
+      213: 799066541047495685
+    second: Top - 3_17
+  - first:
+      213: 932336488735875337
+    second: Top - 3_18
+  - first:
+      213: -6273329187703443902
+    second: Top - 3_19
+  - first:
+      213: 30316573730855053
+    second: Top - 3_20
+  - first:
+      213: 6083033825173687280
+    second: Top - 3_21
+  - first:
+      213: 6392033622217169604
+    second: Top - 3_22
+  - first:
+      213: 4522963730995136783
+    second: Top - 3_23
+  - first:
+      213: -615533910575389120
+    second: Top - 3_24
+  - first:
+      213: -950532728010399754
+    second: Top - 3_25
+  - first:
+      213: -4915121834740969569
+    second: Top - 3_26
+  - first:
+      213: 1650714566078340619
+    second: Top - 3_27
+  - first:
+      213: 6872509592622306047
+    second: Top - 3_28
+  - first:
+      213: -2417452839944733275
+    second: Top - 3_29
+  - first:
+      213: 6844366460286781324
+    second: Top - 3_30
+  - first:
+      213: -5785020275617165019
+    second: Top - 3_31
+  - first:
+      213: -7411299731062379934
+    second: Top - 3_32
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Top - 3_0
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 2490
+        width: 35
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd50ebf343991490800000000000000
+      internalID: -7775021361480573441
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_1
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 2491
+        width: 24
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4649bd16508bf780800000000000000
+      internalID: -8648177552080681395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_2
+      rect:
+        serializedVersion: 2
+        x: 138
+        y: 2491
+        width: 34
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b3c3bbe129d37070800000000000000
+      internalID: 8103058894281229235
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_3
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 2491
+        width: 36
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bddc9837a01eb63f0800000000000000
+      internalID: -906383464980689445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_4
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 2491
+        width: 39
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1907071f05d428da0800000000000000
+      internalID: -5944103548132233071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_5
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 2490
+        width: 34
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 705e4453883139060800000000000000
+      internalID: 6958927324947735815
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_6
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 2491
+        width: 36
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9905bdb4cffb780800000000000000
+      internalID: -8664929755305305686
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_7
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 2491
+        width: 14
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 082f4223b60faf0c0800000000000000
+      internalID: -4541052931056274816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_8
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 2490
+        width: 34
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eda9bf8275bab60a0800000000000000
+      internalID: -6887222814294959394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_9
+      rect:
+        serializedVersion: 2
+        x: 416
+        y: 2491
+        width: 32
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 050c68c7565d110a0800000000000000
+      internalID: -6912509321179381680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_10
+      rect:
+        serializedVersion: 2
+        x: 477
+        y: 2491
+        width: 46
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85460cd5b3c4f81c0800000000000000
+      internalID: -4499293684860165032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_11
+      rect:
+        serializedVersion: 2
+        x: 531
+        y: 2491
+        width: 39
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 213bc921fde322030800000000000000
+      internalID: 3468403790839591698
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_12
+      rect:
+        serializedVersion: 2
+        x: 570
+        y: 2491
+        width: 36
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e7e988a1e338b6b0800000000000000
+      internalID: -5280413518803638304
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_13
+      rect:
+        serializedVersion: 2
+        x: 612
+        y: 2490
+        width: 34
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d33f110c1d2d28b10800000000000000
+      internalID: 1982378584308839229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_14
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 2491
+        width: 35
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80ad559f86f86ed20800000000000000
+      internalID: 3307488657372731912
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_15
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 2527
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f7d6a834cf9dc0450800000000000000
+      internalID: 6056455276394605951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_16
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 2491
+        width: 37
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f3e83dea057f9970800000000000000
+      internalID: 8763852089676325879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_17
+      rect:
+        serializedVersion: 2
+        x: 802
+        y: 2491
+        width: 39
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50c390319cad61b00800000000000000
+      internalID: 799066541047495685
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_18
+      rect:
+        serializedVersion: 2
+        x: 848
+        y: 2491
+        width: 31
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 901ac36c81350fc00800000000000000
+      internalID: 932336488735875337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_19
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 2490
+        width: 35
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24ea8df5758a0f8a0800000000000000
+      internalID: -6273329187703443902
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_20
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 2491
+        width: 35
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d88d80063c4bb6000800000000000000
+      internalID: 30316573730855053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_21
+      rect:
+        serializedVersion: 2
+        x: 974
+        y: 2491
+        width: 35
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbc922e8074b6450800000000000000
+      internalID: 6083033825173687280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_22
+      rect:
+        serializedVersion: 2
+        x: 1017
+        y: 2490
+        width: 35
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ca9b9486b015b850800000000000000
+      internalID: 6392033622217169604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_23
+      rect:
+        serializedVersion: 2
+        x: 1062
+        y: 2491
+        width: 35
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09c0f5bc8bc4ce30800000000000000
+      internalID: 4522963730995136783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_24
+      rect:
+        serializedVersion: 2
+        x: 1106
+        y: 2491
+        width: 36
+        height: 70
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04662f86b2f2577f0800000000000000
+      internalID: -615533910575389120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_25
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 2491
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6ff9e8f15870fc2f0800000000000000
+      internalID: -950532728010399754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_26
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 2491
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f8f749bbaf9cbb0800000000000000
+      internalID: -4915121834740969569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_27
+      rect:
+        serializedVersion: 2
+        x: 1
+        y: 3
+        width: 150
+        height: 2419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0e99a8e62488e610800000000000000
+      internalID: 1650714566078340619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_28
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 0
+        width: 1500
+        height: 2422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ff297b7ff0f006f50800000000000000
+      internalID: 6872509592622306047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_29
+      rect:
+        serializedVersion: 2
+        x: 1856
+        y: 0
+        width: 1500
+        height: 2422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5adb5d5437b737ed0800000000000000
+      internalID: -2417452839944733275
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_30
+      rect:
+        serializedVersion: 2
+        x: 3457
+        y: 0
+        width: 1500
+        height: 2422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c87cdf958031cfe50800000000000000
+      internalID: 6844366460286781324
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_31
+      rect:
+        serializedVersion: 2
+        x: 5058
+        y: 0
+        width: 1499
+        height: 2422
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 521186da5ba77bfa0800000000000000
+      internalID: -5785020275617165019
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Top - 3_32
+      rect:
+        serializedVersion: 2
+        x: 6665
+        y: 3
+        width: 147
+        height: 2419
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a241e4926c52990800000000000000
+      internalID: -7411299731062379934
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Top - 3_0: -7775021361480573441
+      Top - 3_1: -8648177552080681395
+      Top - 3_10: -4499293684860165032
+      Top - 3_11: 3468403790839591698
+      Top - 3_12: -5280413518803638304
+      Top - 3_13: 1982378584308839229
+      Top - 3_14: 3307488657372731912
+      Top - 3_15: 6056455276394605951
+      Top - 3_16: 8763852089676325879
+      Top - 3_17: 799066541047495685
+      Top - 3_18: 932336488735875337
+      Top - 3_19: -6273329187703443902
+      Top - 3_2: 8103058894281229235
+      Top - 3_20: 30316573730855053
+      Top - 3_21: 6083033825173687280
+      Top - 3_22: 6392033622217169604
+      Top - 3_23: 4522963730995136783
+      Top - 3_24: -615533910575389120
+      Top - 3_25: -950532728010399754
+      Top - 3_26: -4915121834740969569
+      Top - 3_27: 1650714566078340619
+      Top - 3_28: 6872509592622306047
+      Top - 3_29: -2417452839944733275
+      Top - 3_3: -906383464980689445
+      Top - 3_30: 6844366460286781324
+      Top - 3_31: -5785020275617165019
+      Top - 3_32: -7411299731062379934
+      Top - 3_4: -5944103548132233071
+      Top - 3_5: 6958927324947735815
+      Top - 3_6: -8664929755305305686
+      Top - 3_7: -4541052931056274816
+      Top - 3_8: -6887222814294959394
+      Top - 3_9: -6912509321179381680
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

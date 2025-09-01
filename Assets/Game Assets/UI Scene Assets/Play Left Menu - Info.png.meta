@@ -1,0 +1,1144 @@
+fileFormatVersion: 2
+guid: 727bc526c1df3a644918006bb5c5b8f8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4422570333316464567
+    second: Play Left Menu - Info_0
+  - first:
+      213: -8204125170888259601
+    second: Play Left Menu - Info_1
+  - first:
+      213: 2897359028005387488
+    second: Play Left Menu - Info_2
+  - first:
+      213: -5101825217040184485
+    second: Play Left Menu - Info_3
+  - first:
+      213: -4912489770383417987
+    second: Play Left Menu - Info_4
+  - first:
+      213: -3822340486625497000
+    second: Play Left Menu - Info_5
+  - first:
+      213: -3851174418082573573
+    second: Play Left Menu - Info_6
+  - first:
+      213: 7393000081697902446
+    second: Play Left Menu - Info_7
+  - first:
+      213: -7267184853751612039
+    second: Play Left Menu - Info_8
+  - first:
+      213: -4618961120946779271
+    second: Play Left Menu - Info_9
+  - first:
+      213: -7709827890714870339
+    second: Play Left Menu - Info_10
+  - first:
+      213: 2068932895403933383
+    second: Play Left Menu - Info_11
+  - first:
+      213: 6251401729315501086
+    second: Play Left Menu - Info_12
+  - first:
+      213: 8087385932677330526
+    second: Play Left Menu - Info_13
+  - first:
+      213: 7985019878301386227
+    second: Play Left Menu - Info_14
+  - first:
+      213: -6218372043576527234
+    second: Play Left Menu - Info_15
+  - first:
+      213: 5174626808939448883
+    second: Play Left Menu - Info_16
+  - first:
+      213: 6987473232510182717
+    second: Play Left Menu - Info_17
+  - first:
+      213: 347648038899624574
+    second: Play Left Menu - Info_18
+  - first:
+      213: 1000449030108685938
+    second: Play Left Menu - Info_19
+  - first:
+      213: 1880334348893880637
+    second: Play Left Menu - Info_20
+  - first:
+      213: -1485545388650777308
+    second: Play Left Menu - Info_21
+  - first:
+      213: -7077570686281718035
+    second: Play Left Menu - Info_22
+  - first:
+      213: -5210725211494402228
+    second: Play Left Menu - Info_23
+  - first:
+      213: 1349028278602671693
+    second: Play Left Menu - Info_24
+  - first:
+      213: -3168311644732385726
+    second: Play Left Menu - Info_25
+  - first:
+      213: -1602863268510914594
+    second: Play Left Menu - Info_26
+  - first:
+      213: -1021154104342888
+    second: Play Left Menu - Info_27
+  - first:
+      213: 4476586586781677829
+    second: Play Left Menu - Info_28
+  - first:
+      213: -2274248254545471680
+    second: Play Left Menu - Info_29
+  - first:
+      213: -3487840799874689788
+    second: Play Left Menu - Info_30
+  - first:
+      213: -6689841356039863758
+    second: Play Left Menu - Info_31
+  - first:
+      213: -3333727633951044347
+    second: Play Left Menu - Info_32
+  - first:
+      213: 5154883180178627027
+    second: Play Left Menu - Info_33
+  - first:
+      213: -701409761148788276
+    second: Play Left Menu - Info_34
+  - first:
+      213: 6549160101184963409
+    second: Play Left Menu - Info_35
+  - first:
+      213: 3511253303375036230
+    second: Play Left Menu - Info_36
+  - first:
+      213: 2624642367568562578
+    second: Play Left Menu - Info_37
+  - first:
+      213: -8621216891584780177
+    second: Play Left Menu - Info_38
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Play Left Menu - Info_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 3516
+        width: 262
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 940cd70b6bfdf92c0800000000000000
+      internalID: -4422570333316464567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_1
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 3420
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe74d58df97152e80800000000000000
+      internalID: -8204125170888259601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_2
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 3420
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ec38036fac753820800000000000000
+      internalID: 2897359028005387488
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_3
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 3421
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5b8038eefca239b0800000000000000
+      internalID: -5101825217040184485
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_4
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 3421
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7d5e81d49453dbb0800000000000000
+      internalID: -4912489770383417987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_5
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 3421
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 850f71c349154fac0800000000000000
+      internalID: -3822340486625497000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_6
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 3421
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf2dd1a6541ed8ac0800000000000000
+      internalID: -3851174418082573573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_7
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 3421
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f890e8766399660800000000000000
+      internalID: 7393000081697902446
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_8
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 3104
+        width: 203
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97d3903f0e5c52b90800000000000000
+      internalID: -7267184853751612039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_9
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 2996
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97b80a2355726efb0800000000000000
+      internalID: -4618961120946779271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_10
+      rect:
+        serializedVersion: 2
+        x: 52
+        y: 2997
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dbd7a8eb160310590800000000000000
+      internalID: -7709827890714870339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_11
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2997
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7cefba6b18356bc10800000000000000
+      internalID: 2068932895403933383
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_12
+      rect:
+        serializedVersion: 2
+        x: 112
+        y: 2997
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e14fc1060c071c650800000000000000
+      internalID: 6251401729315501086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_13
+      rect:
+        serializedVersion: 2
+        x: 137
+        y: 2997
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e5639be28aa2c3070800000000000000
+      internalID: 8087385932677330526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_14
+      rect:
+        serializedVersion: 2
+        x: 163
+        y: 2997
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f5469ad54d70de60800000000000000
+      internalID: 7985019878301386227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_15
+      rect:
+        serializedVersion: 2
+        x: 190
+        y: 2997
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e76b66d9297e3b9a0800000000000000
+      internalID: -6218372043576527234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_16
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 2996
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33a8c089aa7ffc740800000000000000
+      internalID: 5174626808939448883
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_17
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 2997
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d35e15d32ed78f060800000000000000
+      internalID: 6987473232510182717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_18
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 2698
+        width: 204
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7a2979ac0813d400800000000000000
+      internalID: 347648038899624574
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_19
+      rect:
+        serializedVersion: 2
+        x: 47
+        y: 2601
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 276238f971f42ed00800000000000000
+      internalID: 1000449030108685938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_20
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 2601
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3109ccb02a481a10800000000000000
+      internalID: 1880334348893880637
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_21
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 2601
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42530cbf658426be0800000000000000
+      internalID: -1485545388650777308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_22
+      rect:
+        serializedVersion: 2
+        x: 133
+        y: 2600
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de6e57b95fa67cd90800000000000000
+      internalID: -7077570686281718035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_23
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 2601
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c4734ba1709cfa7b0800000000000000
+      internalID: -5210725211494402228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_24
+      rect:
+        serializedVersion: 2
+        x: 188
+        y: 2601
+        width: 10
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d46a11a6216b8b210800000000000000
+      internalID: 1349028278602671693
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_25
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 2600
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2461ef57855e704d0800000000000000
+      internalID: -3168311644732385726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_26
+      rect:
+        serializedVersion: 2
+        x: 232
+        y: 2601
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed7a2e0895c71c9e0800000000000000
+      internalID: -1602863268510914594
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_27
+      rect:
+        serializedVersion: 2
+        x: 49
+        y: 2294
+        width: 203
+        height: 209
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8968958044f5cfff0800000000000000
+      internalID: -1021154104342888
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_28
+      rect:
+        serializedVersion: 2
+        x: 81
+        y: 2189
+        width: 9
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 509766f58c7002e30800000000000000
+      internalID: 4476586586781677829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_29
+      rect:
+        serializedVersion: 2
+        x: 96
+        y: 2189
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 047d3c0134f3070e0800000000000000
+      internalID: -2274248254545471680
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_30
+      rect:
+        serializedVersion: 2
+        x: 125
+        y: 2189
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 405da5a9543b89fc0800000000000000
+      internalID: -3487840799874689788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_31
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 2189
+        width: 10
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 232c6812bb8e823a0800000000000000
+      internalID: -6689841356039863758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_32
+      rect:
+        serializedVersion: 2
+        x: 169
+        y: 2189
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50dc17831683cb1d0800000000000000
+      internalID: -3333727633951044347
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_33
+      rect:
+        serializedVersion: 2
+        x: 198
+        y: 2189
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d9de2dc0f2d98740800000000000000
+      internalID: 5154883180178627027
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_34
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 134
+        width: 199
+        height: 193
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc12cb8d9871446f0800000000000000
+      internalID: -701409761148788276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_35
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 29
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1538a40c96a43ea50800000000000000
+      internalID: 6549160101184963409
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_36
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 29
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64ff518a64a7ab030800000000000000
+      internalID: 3511253303375036230
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_37
+      rect:
+        serializedVersion: 2
+        x: 154
+        y: 29
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2994d5dc35a9c6420800000000000000
+      internalID: 2624642367568562578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Play Left Menu - Info_38
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 29
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f68ed7d0ae84b5880800000000000000
+      internalID: -8621216891584780177
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Play Left Menu - Info_0: -4422570333316464567
+      Play Left Menu - Info_1: -8204125170888259601
+      Play Left Menu - Info_10: -7709827890714870339
+      Play Left Menu - Info_11: 2068932895403933383
+      Play Left Menu - Info_12: 6251401729315501086
+      Play Left Menu - Info_13: 8087385932677330526
+      Play Left Menu - Info_14: 7985019878301386227
+      Play Left Menu - Info_15: -6218372043576527234
+      Play Left Menu - Info_16: 5174626808939448883
+      Play Left Menu - Info_17: 6987473232510182717
+      Play Left Menu - Info_18: 347648038899624574
+      Play Left Menu - Info_19: 1000449030108685938
+      Play Left Menu - Info_2: 2897359028005387488
+      Play Left Menu - Info_20: 1880334348893880637
+      Play Left Menu - Info_21: -1485545388650777308
+      Play Left Menu - Info_22: -7077570686281718035
+      Play Left Menu - Info_23: -5210725211494402228
+      Play Left Menu - Info_24: 1349028278602671693
+      Play Left Menu - Info_25: -3168311644732385726
+      Play Left Menu - Info_26: -1602863268510914594
+      Play Left Menu - Info_27: -1021154104342888
+      Play Left Menu - Info_28: 4476586586781677829
+      Play Left Menu - Info_29: -2274248254545471680
+      Play Left Menu - Info_3: -5101825217040184485
+      Play Left Menu - Info_30: -3487840799874689788
+      Play Left Menu - Info_31: -6689841356039863758
+      Play Left Menu - Info_32: -3333727633951044347
+      Play Left Menu - Info_33: 5154883180178627027
+      Play Left Menu - Info_34: -701409761148788276
+      Play Left Menu - Info_35: 6549160101184963409
+      Play Left Menu - Info_36: 3511253303375036230
+      Play Left Menu - Info_37: 2624642367568562578
+      Play Left Menu - Info_38: -8621216891584780177
+      Play Left Menu - Info_4: -4912489770383417987
+      Play Left Menu - Info_5: -3822340486625497000
+      Play Left Menu - Info_6: -3851174418082573573
+      Play Left Menu - Info_7: 7393000081697902446
+      Play Left Menu - Info_8: -7267184853751612039
+      Play Left Menu - Info_9: -4618961120946779271
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

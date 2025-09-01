@@ -1,0 +1,962 @@
+fileFormatVersion: 2
+guid: 29432197c5050fe4187bbc676cd2e9a7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2963754797449854567
+    second: Shop Left Menu - Info_0
+  - first:
+      213: -8967547570737953682
+    second: Shop Left Menu - Info_1
+  - first:
+      213: 8164558806446550168
+    second: Shop Left Menu - Info_2
+  - first:
+      213: 720591331079094641
+    second: Shop Left Menu - Info_3
+  - first:
+      213: -3316754601405990486
+    second: Shop Left Menu - Info_4
+  - first:
+      213: -5952669000881278581
+    second: Shop Left Menu - Info_5
+  - first:
+      213: 7284980412662718176
+    second: Shop Left Menu - Info_6
+  - first:
+      213: 1457877552263047960
+    second: Shop Left Menu - Info_7
+  - first:
+      213: 969559920550777980
+    second: Shop Left Menu - Info_8
+  - first:
+      213: -1491672682757843896
+    second: Shop Left Menu - Info_9
+  - first:
+      213: 8202532907854196656
+    second: Shop Left Menu - Info_10
+  - first:
+      213: -8118281582918461148
+    second: Shop Left Menu - Info_11
+  - first:
+      213: 6819221821377530568
+    second: Shop Left Menu - Info_12
+  - first:
+      213: 2936062069303998879
+    second: Shop Left Menu - Info_13
+  - first:
+      213: -7867095320351888181
+    second: Shop Left Menu - Info_14
+  - first:
+      213: -7186327980957887410
+    second: Shop Left Menu - Info_15
+  - first:
+      213: 564784506926228781
+    second: Shop Left Menu - Info_16
+  - first:
+      213: 8947079653187333829
+    second: Shop Left Menu - Info_17
+  - first:
+      213: -6512143975456579800
+    second: Shop Left Menu - Info_18
+  - first:
+      213: -9034849663838495688
+    second: Shop Left Menu - Info_19
+  - first:
+      213: -687475200171146361
+    second: Shop Left Menu - Info_20
+  - first:
+      213: -7941968782738523966
+    second: Shop Left Menu - Info_21
+  - first:
+      213: 7755349842949886550
+    second: Shop Left Menu - Info_22
+  - first:
+      213: 5170991210321827483
+    second: Shop Left Menu - Info_23
+  - first:
+      213: -2771428134937230443
+    second: Shop Left Menu - Info_24
+  - first:
+      213: -4539747403770845870
+    second: Shop Left Menu - Info_25
+  - first:
+      213: -8681482422997297746
+    second: Shop Left Menu - Info_26
+  - first:
+      213: -7249457563437448665
+    second: Shop Left Menu - Info_27
+  - first:
+      213: -4446301323723639220
+    second: Shop Left Menu - Info_28
+  - first:
+      213: -5006072749952259095
+    second: Shop Left Menu - Info_29
+  - first:
+      213: -1588910197584606246
+    second: Shop Left Menu - Info_30
+  - first:
+      213: -6715399626440279691
+    second: Shop Left Menu - Info_31
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 16384
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_0
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 3517
+        width: 244
+        height: 208
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 76ebb5f194f512920800000000000000
+      internalID: 2963754797449854567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_1
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 3420
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e644fbb1ffedc8380800000000000000
+      internalID: -8967547570737953682
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_2
+      rect:
+        serializedVersion: 2
+        x: 61
+        y: 3420
+        width: 24
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 89ca80e0af65e4170800000000000000
+      internalID: 8164558806446550168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_3
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 3421
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 171023d6ffd000a00800000000000000
+      internalID: 720591331079094641
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_4
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 3421
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aa9bd00534588f1d0800000000000000
+      internalID: -3316754601405990486
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_5
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 3421
+        width: 27
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b81fdf0151fd36da0800000000000000
+      internalID: -5952669000881278581
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_6
+      rect:
+        serializedVersion: 2
+        x: 195
+        y: 3421
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ee907c7613791560800000000000000
+      internalID: 7284980412662718176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_7
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 3421
+        width: 26
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81ba7acd8eb6b3410800000000000000
+      internalID: 1457877552263047960
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_8
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 3092
+        width: 254
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7492ec5c91947d00800000000000000
+      internalID: 969559920550777980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_9
+      rect:
+        serializedVersion: 2
+        x: 34
+        y: 2997
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 844901729938c4be0800000000000000
+      internalID: -1491672682757843896
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_10
+      rect:
+        serializedVersion: 2
+        x: 71
+        y: 2996
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0bfe917883045d170800000000000000
+      internalID: 8202532907854196656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_11
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 2997
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4299c8fa9e1165f80800000000000000
+      internalID: -8118281582918461148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_12
+      rect:
+        serializedVersion: 2
+        x: 131
+        y: 2996
+        width: 23
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8caccc3ed1eb2ae50800000000000000
+      internalID: 6819221821377530568
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_13
+      rect:
+        serializedVersion: 2
+        x: 157
+        y: 2997
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f99fc5765ecfeb820800000000000000
+      internalID: 2936062069303998879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_14
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 2997
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bcca940ec7672d290800000000000000
+      internalID: -7867095320351888181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_15
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 2997
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e441e8fa6c8054c90800000000000000
+      internalID: -7186327980957887410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_16
+      rect:
+        serializedVersion: 2
+        x: 17
+        y: 2692
+        width: 254
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d256bf5448486d700800000000000000
+      internalID: 564784506926228781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_17
+      rect:
+        serializedVersion: 2
+        x: 73
+        y: 2600
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ce2b597a896a2c70800000000000000
+      internalID: 8947079653187333829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_18
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 2601
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82fd5b0ae8730a5a0800000000000000
+      internalID: -6512143975456579800
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_19
+      rect:
+        serializedVersion: 2
+        x: 129
+        y: 2601
+        width: 23
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83c59d37914cd9280800000000000000
+      internalID: -9034849663838495688
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_20
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2601
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78388e5a2f89576f0800000000000000
+      internalID: -687475200171146361
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_21
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 2601
+        width: 21
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8f0af687578c190800000000000000
+      internalID: -7941968782738523966
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_22
+      rect:
+        serializedVersion: 2
+        x: 18
+        y: 2280
+        width: 252
+        height: 231
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 652d8e1b79980ab60800000000000000
+      internalID: 7755349842949886550
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_23
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 2189
+        width: 10
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9656e3db1d03c740800000000000000
+      internalID: 5170991210321827483
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_24
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 2189
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5930b808bc8e989d0800000000000000
+      internalID: -2771428134937230443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_25
+      rect:
+        serializedVersion: 2
+        x: 130
+        y: 2189
+        width: 22
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 255ac34f9c39ff0c0800000000000000
+      internalID: -4539747403770845870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_26
+      rect:
+        serializedVersion: 2
+        x: 156
+        y: 2189
+        width: 32
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea5d2759bbd258780800000000000000
+      internalID: -8681482422997297746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_27
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 143
+        width: 196
+        height: 179
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 722ca0d51c0c46b90800000000000000
+      internalID: -7249457563437448665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_28
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 28
+        width: 24
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c467a1be0809b42c0800000000000000
+      internalID: -4446301323723639220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_29
+      rect:
+        serializedVersion: 2
+        x: 114
+        y: 29
+        width: 25
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eb25537b5bd68ab0800000000000000
+      internalID: -5006072749952259095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_30
+      rect:
+        serializedVersion: 2
+        x: 144
+        y: 28
+        width: 25
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adb49fcf79e03f9e0800000000000000
+      internalID: -1588910197584606246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Shop Left Menu - Info_31
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 29
+        width: 24
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5797c359e9b1ec2a0800000000000000
+      internalID: -6715399626440279691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Shop Left Menu - Info_0: 2963754797449854567
+      Shop Left Menu - Info_1: -8967547570737953682
+      Shop Left Menu - Info_10: 8202532907854196656
+      Shop Left Menu - Info_11: -8118281582918461148
+      Shop Left Menu - Info_12: 6819221821377530568
+      Shop Left Menu - Info_13: 2936062069303998879
+      Shop Left Menu - Info_14: -7867095320351888181
+      Shop Left Menu - Info_15: -7186327980957887410
+      Shop Left Menu - Info_16: 564784506926228781
+      Shop Left Menu - Info_17: 8947079653187333829
+      Shop Left Menu - Info_18: -6512143975456579800
+      Shop Left Menu - Info_19: -9034849663838495688
+      Shop Left Menu - Info_2: 8164558806446550168
+      Shop Left Menu - Info_20: -687475200171146361
+      Shop Left Menu - Info_21: -7941968782738523966
+      Shop Left Menu - Info_22: 7755349842949886550
+      Shop Left Menu - Info_23: 5170991210321827483
+      Shop Left Menu - Info_24: -2771428134937230443
+      Shop Left Menu - Info_25: -4539747403770845870
+      Shop Left Menu - Info_26: -8681482422997297746
+      Shop Left Menu - Info_27: -7249457563437448665
+      Shop Left Menu - Info_28: -4446301323723639220
+      Shop Left Menu - Info_29: -5006072749952259095
+      Shop Left Menu - Info_3: 720591331079094641
+      Shop Left Menu - Info_30: -1588910197584606246
+      Shop Left Menu - Info_31: -6715399626440279691
+      Shop Left Menu - Info_4: -3316754601405990486
+      Shop Left Menu - Info_5: -5952669000881278581
+      Shop Left Menu - Info_6: 7284980412662718176
+      Shop Left Menu - Info_7: 1457877552263047960
+      Shop Left Menu - Info_8: 969559920550777980
+      Shop Left Menu - Info_9: -1491672682757843896
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
